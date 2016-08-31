@@ -1,1 +1,1 @@
-<p id="footer">&copy; Mystwood Publishers Limited</p>
+<p id="footer">&copy; Dina Coding (Un)Limited</p>
