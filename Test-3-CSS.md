@@ -9,6 +9,9 @@
 		<h2>Sprout.</h2>
 		<p>A book by J. Daniel Bedford</p>
 		<a href="#">Read now.</a>
+
+<img src="http://www.fond-ecran-image.com/hotlink.php?photo=/galerie-membre/fleur-aeonium-arboreum/plante-grasse.jpg">
+
 	</div>
 	<p id="footer">&copy; Mystwood Publishers Limited</p>
 </body>
