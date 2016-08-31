@@ -10,7 +10,7 @@
 		<p>A book by J. Daniel Bedford</p>
 		<a href="#">Read now.</a>
 
-<img src="http://www.fond-ecran-image.com/hotlink.php?photo=/galerie-membre/fleur-aeonium-arboreum/plante-grasse.jpg">
+<img src="http://a403.idata.over-blog.com/3/48/01/79/ANNUELES-POTEES/ANNUELES-POTEES-1499.jpg">
 
 	</div>
 	<p id="footer">&copy; Mystwood Publishers Limited</p>
