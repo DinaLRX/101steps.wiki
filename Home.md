@@ -19,7 +19,7 @@
     Here is a
   <a href= cities.html>List</a> of cities where you can find us: 
   </p>
-  <img src="https://s3.amazonaws.com/codecademy-content/projects/make-a-website/lesson-1/bikes2.jpg"/>
+ 
 
 </body>
 </html>
